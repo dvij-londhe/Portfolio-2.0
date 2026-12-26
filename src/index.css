@@ -1,0 +1,72 @@
+@import url(https://fonts.googleapis.com/css?family=JetBrains+Mono:100,200,300,regular,500,600,700,800,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic);
+
+:root {
+    /* colors */
+    --background : #0D1117;
+    --surface: #161B22;
+    --border-clr: #30363D;
+
+    --text-primary: #E6EDF3;
+    --text-dim: #8B949E;
+    --accent-green: #7EE787;
+    --accent-blue: #79C0FF;
+    --terminal-red: #FF5F56;
+    --terminal-yellow: #FFBD2E;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "JetBrains Mono";
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text-primary)
+}
+
+/* ============= HELPER CLASSES ============*/
+
+.wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.hero h1{
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--text-primary)
+}
+
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.section-label {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--accent-green);
+}
+
+nav a{
+
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-dim);
+
+}
+
+nav a:active {
+    color: var(--text-primary);
+}
+
+.button {
+    font-size: 13px;
+    font-weight: 500;
+    outline: var(--accent-green);
+}
